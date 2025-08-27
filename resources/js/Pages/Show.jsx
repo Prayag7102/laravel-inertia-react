@@ -10,6 +10,8 @@ function Show({ post }) {
     destroy(`/posts/${post.id}`)
   }
 
+  
+
   return (
     <>
     <Head>
